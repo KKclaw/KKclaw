@@ -4,7 +4,7 @@ English first, 繁體中文在後 (Traditional Chinese follows below).
 
 ## English
 
-I started with no computer or coding background. I learned by working with AI agents, and I now rely on them every day. I write about practical AI-agent skills: what a tool does, a number or spec you can check, and a link to the original author. I try free and open-source tools before I write about them.
+I work with AI agents every day, and I write about practical AI-agent skills: what a tool does, a number or spec you can check, and a link to the original author. I try free and open-source tools before I write about them.
 
 X: [@Kelvin_KK999](https://x.com/Kelvin_KK999) (posts are mostly in Traditional Chinese)
 
@@ -26,7 +26,7 @@ Every repository says on its first screen what has and has not been tested. Noth
 
 ## 繁體中文
 
-我一開始不懂電腦，也不會寫程式，是跟著 AI agent 一路摸索，到現在每天都離不開它。我分享實用的 AI agent 技能：這個工具能做什麼、有哪些可以查證的數字或規格、原作者的連結。寫之前，我會先自己試過免費或開源的工具。
+我每天都和 AI agent 一起工作，並分享實用的 AI agent 技能：這個工具能做什麼、有哪些可以查證的數字或規格、原作者的連結。寫之前，我會先自己試過免費或開源的工具。
 
 X：[@Kelvin_KK999](https://x.com/Kelvin_KK999)（主要用繁體中文發文）
 
